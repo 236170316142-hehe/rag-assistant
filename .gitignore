@@ -1,0 +1,17 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+*.log
+uploads/
+generated/
+*.json
+!package.json
+!requirements.txt
+!FIREBASE_SETUP.md
+image.png
+test_image.png
+server.err.log
+server.out.log
+uvicorn.err.log
+uvicorn.out.log
